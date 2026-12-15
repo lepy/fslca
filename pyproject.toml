@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "fslca"
-version = "0.1.0"
+version = "1.0.0"
 description = "Interface package for screening LCA with parameter uncertainty (triangular numbers)"
 readme = "README.md"
 license = "MIT"
